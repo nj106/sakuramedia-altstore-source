@@ -1,0 +1,36 @@
+{
+  "name": "SakuraMedia",
+  "identifier": "com.example.sakuramedia.source",
+  "subtitle": "SakuraMedia iOS stable releases",
+  "description": "AltStore/SideStore source tracking stable SakuraMedia iOS releases from tinypinglite/sakuramedia.",
+  "iconURL": "https://raw.githubusercontent.com/tinypinglite/sakuramedia/main/assets/brand/sakuramedia-logo.png",
+  "website": "https://github.com/tinypinglite/sakuramedia",
+  "tintColor": "#E88CA0",
+  "apps": [
+    {
+      "name": "SakuraMedia",
+      "bundleIdentifier": "com.example.sakuramedia",
+      "developerName": "tinypinglite",
+      "subtitle": "Self-hosted JAV media library client",
+      "localizedDescription": "SakuraMedia iOS client. Requires a self-hosted SakuraMedia backend.",
+      "iconURL": "https://raw.githubusercontent.com/tinypinglite/sakuramedia/main/assets/brand/sakuramedia-logo.png",
+      "tintColor": "#E88CA0",
+      "category": "entertainment",
+      "version": "0.18.5",
+      "versionDate": "2026-12-21T04:59:57Z",
+      "downloadURL": "https://github.com/tinypinglite/sakuramedia/releases/download/v0.18.5/sakuramedia-ios-v0.18.5-sidestore-ready.ipa",
+      "size": 23234025,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.18.5",
+          "date": "2026-12-21T04:59:57Z",
+          "downloadURL": "https://github.com/tinypinglite/sakuramedia/releases/download/v0.18.5/sakuramedia-ios-v0.18.5-sidestore-ready.ipa",
+          "size": 23234025,
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
