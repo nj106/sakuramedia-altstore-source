@@ -16,12 +16,19 @@
       "iconURL": "https://raw.githubusercontent.com/tinypinglite/sakuramedia/main/assets/brand/sakuramedia-logo.png",
       "tintColor": "#E88CA0",
       "category": "entertainment",
-      "version": "0.18.8",
-      "versionDate": "2026-12-29T11:33:30Z",
-      "downloadURL": "https://github.com/tinypinglite/sakuramedia/releases/download/v0.18.8/sakuramedia-ios-v0.18.8-sidestore-ready.ipa",
-      "size": 23563673,
+      "version": "0.18.9",
+      "versionDate": "2026-12-30T13:28:37Z",
+      "downloadURL": "https://github.com/tinypinglite/sakuramedia/releases/download/v0.18.9/sakuramedia-ios-v0.18.9-sidestore-ready.ipa",
+      "size": 23574300,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.18.9",
+          "date": "2026-12-30T13:28:37Z",
+          "downloadURL": "https://github.com/tinypinglite/sakuramedia/releases/download/v0.18.9/sakuramedia-ios-v0.18.9-sidestore-ready.ipa",
+          "size": 23574300,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.18.8",
           "date": "2026-12-29T11:33:30Z",
